@@ -2,8 +2,8 @@
 
 Персональное портфолио Full-stack Product Developer: кейсы, живые демо и исходный код продуктов.
 
-**Сайт:** https://portfolio-kappa-teal-36.vercel.app/  
-**CRM-кейс:** https://portfolio-kappa-teal-36.vercel.app/projects/relay-crm  
+**Сайт:** https://portfolio-blagone.vercel.app/  
+**CRM-кейс:** https://portfolio-blagone.vercel.app/projects/relay-crm  
 **Демо Relay CRM:** https://client-crm-ebon.vercel.app/
 
 ## Проекты
@@ -11,7 +11,7 @@
 ### Relay CRM
 Full-stack CRM для работы с клиентами и заявками: воронка, календарь, отчёты, роли команды, аудит действий, импорт и экспорт CSV, тёмная тема.
 
-- [Открыть кейс](https://portfolio-kappa-teal-36.vercel.app/projects/relay-crm)
+- [Открыть кейс](https://portfolio-blagone.vercel.app/projects/relay-crm)
 - [Открыть демо](https://client-crm-ebon.vercel.app/)
 - [Исходный код](https://github.com/blagone/relay-crm)
 
